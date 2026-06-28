@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.nfccheckin",
+  "appName": "NFC Check-in",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

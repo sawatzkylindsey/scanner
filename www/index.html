@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Check-in</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body data-state="idle">
+
+  <main class="screen">
+    <header class="eyebrow">check-in</header>
+
+    <button id="scanBtn" class="scan-dial" aria-label="Scan tag">
+      <span class="scan-dial-ring"></span>
+      <span class="scan-dial-label" id="dialLabel">tap to scan</span>
+    </button>
+
+    <div class="result" id="result" hidden>
+      <div class="result-glyph" id="resultGlyph"></div>
+      <div class="result-status" id="resultStatus"></div>
+      <div class="result-uid" id="resultUid"></div>
+    </div>
+
+    <section class="log">
+      <h2 class="log-heading">recent scans</h2>
+      <ul class="log-list" id="logList">
+        <li class="log-empty">No scans yet</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
